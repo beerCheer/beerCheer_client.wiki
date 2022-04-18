@@ -6,8 +6,8 @@
 ---
 
 ### 🤙🏻 Team Rule 
-  -  [GitHub 사용 규칙]
-  -  [Project 진행 규칙]
+  -  [GitHub 사용 규칙](https://github.com/beerCheer/beerCheer_client/wiki/githubRule)
+  -  [Project 진행 규칙](https://github.com/beerCheer/beerCheer_client/wiki/projectRule)
 
 ---
 ### Position
@@ -23,8 +23,8 @@
   - [Tech Stack]
 ---
 ### 기록 🖊
-  - [Meeting Log]
-  - [Dev Log]
+  - [Meeting Log](https://github.com/beerCheer/beerCheer_client/wiki/meetinglog)
+  - [Dev Log](https://github.com/beerCheer/beerCheer_client/wiki/devlog)
 
 ---
 ### 래퍼런스

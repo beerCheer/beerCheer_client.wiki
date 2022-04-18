@@ -1,7 +1,7 @@
 ## BeerCheer 🍺
 
 ### 🏡 Home 
-  - [wiki]
+  - [wiki](https://github.com/beerCheer/beerCheer_client/wiki)
 
 ---
 
